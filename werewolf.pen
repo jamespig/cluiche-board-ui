@@ -1,0 +1,4792 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "0FSqC",
+      "x": -162,
+      "y": -696,
+      "name": "Dialog - 加入房間",
+      "width": 400,
+      "fill": "#FFFFFF",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "lv9QY",
+          "name": "header",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "7V7lM",
+              "name": "headerTitle",
+              "fill": "#0A0A0A",
+              "content": "加入房間",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 18,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "5GPPw",
+              "name": "closeBtn",
+              "fill": "#0A0A0A",
+              "content": "×",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TMRtL",
+          "name": "formArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "DspOS",
+              "name": "roomLabel",
+              "fill": "#0A0A0A",
+              "content": "房號",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "dDjwI",
+              "name": "roomInput",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": 12,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "02rxI",
+                  "name": "roomInputText",
+                  "fill": "#737373",
+                  "content": "請輸入 6 位數房號",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "x7U8d",
+              "name": "nameLabel",
+              "fill": "#0A0A0A",
+              "content": "昧稱（選填）",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "4z6xY",
+              "name": "nameInput",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": 12,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZuV73",
+                  "name": "nameInputText",
+                  "fill": "#737373",
+                  "content": "輸入臨時昧稱",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MxvBz",
+          "name": "buttonArea",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1
+            }
+          },
+          "gap": 12,
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "NHQhn",
+              "name": "cancelBtn",
+              "width": 80,
+              "height": 44,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VE8kZ",
+                  "name": "cancelBtnText",
+                  "fill": "#0A0A0A",
+                  "content": "取消",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mHr1S",
+              "name": "joinBtn",
+              "width": 80,
+              "height": 44,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oDl8h",
+                  "name": "joinBtnText",
+                  "fill": "#FFFFFF",
+                  "content": "加入",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3y5TH",
+          "name": "QR Code Section",
+          "width": "fill_container",
+          "stroke": {
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#F0F0F0"
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            16,
+            0
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "tYShP",
+              "name": "qr_label",
+              "fill": "#777777",
+              "content": "或掃描 QR Code 加入",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "vmt0N",
+              "name": "qr_box",
+              "width": 160,
+              "height": 160,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#0A0A0A"
+              },
+              "padding": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "ArldL",
+                  "name": "qr_img",
+                  "width": 140,
+                  "height": 140,
+                  "iconFontName": "qr-code",
+                  "iconFontFamily": "lucide",
+                  "fill": "#0A0A0A"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "1SlMe",
+      "x": -687,
+      "y": -478,
+      "name": "Dialog - 建立房間",
+      "width": 400,
+      "fill": "#FFFFFF",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "tL4ho",
+          "name": "header",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            }
+          },
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ODePG",
+              "name": "headerTitle",
+              "fill": "#0A0A0A",
+              "content": "建立房間",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 18,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "fpjZG",
+              "name": "closeBtn",
+              "fill": "#0A0A0A",
+              "content": "×",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "m5JFg",
+          "name": "formArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "jevWC",
+              "name": "ruleLabel",
+              "fill": "#0A0A0A",
+              "content": "房間名稱",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "wtv4W",
+              "name": "ruleSelect",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "padding": 12,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5jpIl",
+                  "name": "ruleSelectText",
+                  "fill": "#0A0A0A",
+                  "content": "快樂玩吧！",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "soew8",
+          "name": "formArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "wNVcS",
+              "name": "ruleLabel",
+              "fill": "#0A0A0A",
+              "content": "遅戲規則",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "89SWa",
+              "name": "ruleSelect",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "padding": 12,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ilB5M",
+                  "name": "ruleSelectText",
+                  "fill": "#0A0A0A",
+                  "content": "10人警長局",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "tKcXK",
+                  "name": "ruleSelectChevron",
+                  "fill": "#737373",
+                  "content": "▼",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PlPhG",
+          "name": "buttonArea",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1
+            }
+          },
+          "gap": 12,
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "jC4i4",
+              "name": "cancelBtn",
+              "width": 80,
+              "height": 44,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jxkfN",
+                  "name": "cancelBtnText",
+                  "fill": "#0A0A0A",
+                  "content": "取消",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1n5m1",
+              "name": "createBtn",
+              "width": 80,
+              "height": 44,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cj63T",
+                  "name": "createBtnText",
+                  "fill": "#FFFFFF",
+                  "content": "建立",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rNwWM",
+      "x": -767,
+      "y": 551,
+      "name": "房間等候頁-非房主",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "X9vXi",
+          "name": "roomHeader",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            }
+          },
+          "gap": 16,
+          "justifyContent": "space_between",
+          "alignItems": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "FoHoY",
+              "name": "roomNoSection",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uYWPr",
+                  "name": "roomNoLabel",
+                  "fill": "#737373",
+                  "content": "ROOM NAME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "YFoMb",
+                  "name": "newFrame",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WKv5R",
+                      "name": "roomNoValue",
+                      "fill": "#0A0A0A",
+                      "content": "快樂玩吧！",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZVCve",
+                      "fill": "#737373",
+                      "textGrowth": "fixed-width-height",
+                      "width": "fit_content(29)",
+                      "height": "fit_content(31)",
+                      "content": "詳\n情",
+                      "lineHeight": 1.1,
+                      "textAlign": "center",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0x5ly",
+              "name": "actionButtons",
+              "height": 32,
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "epnpF",
+                  "name": "shareBtn",
+                  "width": 73,
+                  "height": 32,
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#000000"
+                  },
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zyDA6",
+                      "name": "shareBtnText",
+                      "fill": "#0A0A0A",
+                      "content": "分享房間",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "PXS1K",
+              "fill": "#ffffff",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G23CT",
+          "name": "statusCard",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "oLw5w",
+              "name": "statusLine1",
+              "width": "fill_container",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "AuRIg",
+                  "name": "ruleName",
+                  "rotation": 0.08926407020637502,
+                  "fill": "#0A0A0A",
+                  "content": "等待其他玩家加入...",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VYP3c",
+          "name": "seatsContainer",
+          "width": "fill_container",
+          "height": 519,
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1,
+              "bottom": 1
+            }
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            16,
+            0
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "i8Qio",
+              "name": "seatsGrid",
+              "width": "fill_container",
+              "height": 503,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "3V2g6",
+                  "x": 59,
+                  "y": 165.84239324340712,
+                  "rotation": 0.09231985784489993,
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "crown",
+                  "iconFontFamily": "lucide",
+                  "fill": "#000000"
+                },
+                {
+                  "type": "frame",
+                  "id": "BwHRa",
+                  "x": 0,
+                  "y": 20,
+                  "name": "row4",
+                  "width": "fill_container(432)",
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "id": "FApWy",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "s10",
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "10",
+                          "flipX": false,
+                          "flipY": false,
+                          "width": 11,
+                          "height": 12,
+                          "x": 34.5,
+                          "y": 68
+                        },
+                        "LsdN4": {
+                          "content": "本人",
+                          "fill": "#000000ff"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "whnyk",
+                  "x": 0,
+                  "y": 141,
+                  "name": "voterGrid",
+                  "width": "fill_container(432)",
+                  "height": 346,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UNnnP",
+                      "x": 0,
+                      "y": 0,
+                      "name": "gameGrid",
+                      "width": "fill_container(432)",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "FsQd4",
+                          "name": "grow1",
+                          "width": "fill_container",
+                          "justifyContent": "space_around",
+                          "children": [
+                            {
+                              "id": "zJM2U",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs1",
+                              "descendants": {
+                                "LsdN4": {
+                                  "content": "玩家 A"
+                                },
+                                "N9PDJ": {
+                                  "enabled": false
+                                },
+                                "WDMPe": {
+                                  "content": "3 票"
+                                }
+                              }
+                            },
+                            {
+                              "id": "b7GKw",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs2",
+                              "opacity": 0.6,
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "02"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家Ｂ"
+                                },
+                                "DmHY6": {
+                                  "enabled": false
+                                },
+                                "xpCHK": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "Qf5mU",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs3",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "03"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 C"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zAWiw",
+                          "name": "grow2",
+                          "width": "fill_container",
+                          "justifyContent": "space_around",
+                          "children": [
+                            {
+                              "id": "tVUO2",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs4",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "04"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 D"
+                                },
+                                "BD5av": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "nqlHf",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs5",
+                              "opacity": 0.6,
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "05"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 E"
+                                },
+                                "DmHY6": {
+                                  "enabled": false
+                                },
+                                "xpCHK": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "vnzt4",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs6",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "06"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 F"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w42Ow",
+                      "x": 0,
+                      "y": 229.80372240851545,
+                      "name": "grow2",
+                      "width": "fill_container(432)",
+                      "justifyContent": "space_around",
+                      "children": [
+                        {
+                          "id": "5PyO5",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs4",
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "07",
+                              "enabled": true
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            },
+                            "BD5av": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "duM8q",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs5",
+                          "opacity": 0.6,
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "08"
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            },
+                            "DmHY6": {
+                              "enabled": false
+                            },
+                            "xpCHK": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "ZMwC9",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs6",
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "09"
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "P18HD",
+                  "x": 59.63616764004507,
+                  "y": 128.22992160730632,
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "crown",
+                  "iconFontFamily": "lucide",
+                  "fill": "#000000"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EZzXa",
+          "name": "actionArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "oIjUw",
+              "name": "startBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#e5e5e5",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WFZtl",
+                  "name": "startBtnText",
+                  "fill": "#000000ff",
+                  "content": "取消準備",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Rvn6n",
+              "name": "leaveBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Qrmiw",
+                  "name": "leaveBtnText",
+                  "fill": "#DC2626",
+                  "content": "離開房間",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "RepeQ",
+      "x": -200,
+      "y": 551,
+      "name": "遊戲階段 - 身份確認",
+      "width": 529,
+      "height": 856,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "NQ3wJ",
+          "name": "header",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BvxkX",
+              "name": "roomHeader",
+              "width": "fill_container",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "bottom": 1
+                }
+              },
+              "gap": 16,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "1K11u",
+                  "name": "roomNoSection",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RFJXQ",
+                      "name": "roomNoLabel",
+                      "fill": "#737373",
+                      "content": "ROOM NAME",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NISSJ",
+                      "name": "roomNoValue",
+                      "fill": "#0A0A0A",
+                      "content": "快樂玩吧！",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "id": "EPSOy",
+              "width": "fill_container",
+              "height": 0,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "LItoa",
+          "fill": "#0A0A0A",
+          "content": "YOUR IDENTITY",
+          "fontFamily": "Space Grotesk",
+          "fontSize": 24,
+          "fontWeight": "900"
+        },
+        {
+          "type": "frame",
+          "id": "LwPkB",
+          "name": "rolePreview",
+          "width": "fill_container",
+          "height": 591,
+          "fill": "#2A2A10",
+          "stroke": {
+            "thickness": 2,
+            "fill": "#FFD70040"
+          },
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 4,
+              "id": "9LNDf",
+              "name": "newRoleShape1",
+              "width": 80,
+              "height": 40,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#FFD700"
+              }
+            },
+            {
+              "type": "text",
+              "id": "mOoem",
+              "fill": "#FFD700",
+              "content": "SEER",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "5BzYg",
+              "fill": "#FFD700",
+              "content": "你的身份：預言家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "r3N6B",
+          "name": "confirmBtn",
+          "width": "fill_container",
+          "height": 44,
+          "fill": "#0A0A0A",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "7Oxf6",
+              "fill": "#FFFFFF",
+              "content": "我已確認身份",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 14,
+              "fontWeight": "800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "FNAH5",
+      "x": 850,
+      "y": 18,
+      "name": "遊戲階段 - 夜間行動",
+      "width": 400,
+      "fill": "#0A0A0A",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "vvTmP",
+          "name": "nHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "bb9OF",
+              "fill": "#ffd700",
+              "content": "NIGHT PHASE",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "9LjRM",
+              "fill": "#ffd700",
+              "content": "第一夜 - 預言家行動中",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "doMrD",
+          "name": "playerList",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zsGz4",
+              "name": "p1",
+              "width": "fill_container",
+              "fill": "#1A1A1A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#FFFFFF"
+              },
+              "padding": 12,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zKN6m",
+                  "fill": "#FFFFFF",
+                  "content": "01 玩家 A",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "rT571",
+                  "name": "btn1",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#000000"
+                  },
+                  "layout": "vertical",
+                  "padding": [
+                    4,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6dZDF",
+                      "fill": "#0A0A0A",
+                      "content": "查驗",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A2s6d",
+              "name": "p2",
+              "width": "fill_container",
+              "fill": "#1A1A1A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#FFFFFF"
+              },
+              "padding": 12,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zuPDR",
+                  "fill": "#FFFFFF",
+                  "content": "02 玩家 B",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "JUZK3",
+                  "name": "btn2",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#000000"
+                  },
+                  "layout": "vertical",
+                  "padding": [
+                    4,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MwNlt",
+                      "fill": "#0A0A0A",
+                      "content": "查驗",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "HnRBK",
+      "x": 400,
+      "y": 550,
+      "name": "遊戲階段 - 白天發言",
+      "width": 400,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "iMwET",
+          "name": "dHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "El0me",
+              "fill": "#0A0A0A",
+              "content": "DAY PHASE",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "AkNPW",
+              "fill": "#737373",
+              "content": "第一天白天 - 警長競選",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "W8YEt",
+          "name": "alert",
+          "width": "fill_container",
+          "fill": "#FEF2F2",
+          "stroke": {
+            "thickness": {
+              "left": 4
+            },
+            "fill": "#DC2626"
+          },
+          "padding": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "zAN1i",
+              "fill": "#DC2626",
+              "content": "昨晚死亡玩家：05 號玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "saihG",
+          "name": "speaking",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 20,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "FKHfo",
+              "fill": "#0A0A0A",
+              "content": "正在發言：03 號玩家",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "frame",
+              "id": "UPtzM",
+              "name": "timer",
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "padding": [
+                4,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UvmYq",
+                  "fill": "#FFFFFF",
+                  "content": "剩餘時間：45s",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XgUAM",
+      "x": 850,
+      "y": 550,
+      "name": "遊戲階段 - 結算畫面",
+      "width": 400,
+      "fill": "#FFFFFF",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "hOkoj",
+          "name": "rHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Er2CB",
+              "fill": "#0A0A0A",
+              "content": "GAME OVER",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "XU4bN",
+              "fill": "#059669",
+              "content": "好人陣營勝利",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FHo97",
+          "name": "logArea",
+          "width": "fill_container",
+          "fill": "#F5F5F5",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "OWnYz",
+              "fill": "#0A0A0A",
+              "content": "關鍵事件回顧",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "f25WZ",
+              "fill": "#737373",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "• 第一晚：預言家驗出 03 為狼人\n• 第二天：03 號玩家被投票出局\n• 第三晚：女巫開毒 08 號狼人",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fEZNf",
+          "name": "btnArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "y6ilV",
+              "name": "b1",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sDlqm",
+                  "fill": "#FFFFFF",
+                  "content": "再來一局",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "laGdY",
+              "name": "b2",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IIkeG",
+                  "fill": "#0A0A0A",
+                  "content": "返回大廳",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "ceqen",
+      "x": 400,
+      "y": 992,
+      "name": "遊戲階段 - 狼人集體行動",
+      "width": 480,
+      "height": 941,
+      "fill": "#1A1A1A",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#FFFFFF"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "mtjTO",
+          "name": "wnHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "coc11",
+              "fill": "#FF4444",
+              "content": "NIGHT",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "o5ObH",
+              "fill": "#FF4444",
+              "content": "Wolf Time",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "WE97T",
+              "fill": "#737373",
+              "content": "請與隊友投票決定今晚要襲擊的玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UROuq",
+          "name": "wolfTeam",
+          "width": "fill_container",
+          "gap": 16,
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Hwkqe",
+              "name": "w1",
+              "width": 90,
+              "fill": "#2A1010",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#FF4444"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "polygon",
+                  "polygonCount": 3,
+                  "id": "J418U",
+                  "rotation": 180,
+                  "fill": "#FF4444",
+                  "width": 40,
+                  "height": 40
+                },
+                {
+                  "type": "text",
+                  "id": "kYtB2",
+                  "fill": "#FF4444",
+                  "content": "你 (03)",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XOUWu",
+      "x": 1300,
+      "y": 550,
+      "name": "遊戲階段 - 警長競選",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "WU8R2",
+          "name": "seHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kGJtd",
+              "fill": "#0A0A0A",
+              "content": "SHERIFF ELECTION",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "Vtdf3",
+              "fill": "#737373",
+              "content": "請選擇是否參與警長競選",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "1EOrn",
+          "name": "rolePreview",
+          "width": "fill_container",
+          "fill": "#2A2A10",
+          "cornerRadius": 20,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#FFD70040"
+          },
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 4,
+              "id": "srqJh",
+              "name": "newRoleShape2",
+              "width": 80,
+              "height": 40,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#FFD700"
+              }
+            },
+            {
+              "type": "text",
+              "id": "rKsuk",
+              "fill": "#FFD700",
+              "content": "SEER",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "BOVlb",
+              "fill": "#FFD700",
+              "content": "你的身份：預言家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tcUBL",
+          "name": "choiceArea",
+          "width": "fill_container",
+          "gap": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "DhQwv",
+              "name": "c1",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gSij1",
+                  "fill": "#FFFFFF",
+                  "content": "參與競選",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2aVzG",
+              "name": "c2",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hR3Lu",
+                  "fill": "#0A0A0A",
+                  "content": "不參與",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Kdl5V",
+      "x": 1850,
+      "y": 18,
+      "name": "遊戲階段 - 白天投票",
+      "width": 480,
+      "height": 547,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "cOSzU",
+          "name": "dvHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "GNIeh",
+              "fill": "#0A0A0A",
+              "content": "VOTING PHASE",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "GD9Ur",
+              "fill": "#737373",
+              "content": "請投出你認為是狼人的玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9fPsV",
+          "name": "voterGrid",
+          "width": "fill_container",
+          "height": 268,
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ikd8r",
+              "name": "gameGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "2hrmz",
+                  "name": "grow1",
+                  "width": "fill_container",
+                  "justifyContent": "space_around",
+                  "children": [
+                    {
+                      "id": "Q9RsK",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs1",
+                      "descendants": {
+                        "LsdN4": {
+                          "content": "玩家 A"
+                        },
+                        "N9PDJ": {
+                          "enabled": true
+                        },
+                        "WDMPe": {
+                          "content": "3 票"
+                        }
+                      }
+                    },
+                    {
+                      "id": "4JBWn",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs2",
+                      "opacity": 0.6,
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "02"
+                        },
+                        "LsdN4": {
+                          "content": "玩家 B"
+                        },
+                        "DmHY6": {
+                          "enabled": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "6cKUe",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs3",
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "03"
+                        },
+                        "LsdN4": {
+                          "content": "玩家 C"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nBtU1",
+                  "name": "grow2",
+                  "width": "fill_container",
+                  "justifyContent": "space_around",
+                  "children": [
+                    {
+                      "id": "4GjFx",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs4",
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "04"
+                        },
+                        "LsdN4": {
+                          "content": "玩家 D"
+                        },
+                        "BD5av": {
+                          "enabled": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "LmvFH",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs5",
+                      "opacity": 0.6,
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "05"
+                        },
+                        "LsdN4": {
+                          "content": "玩家 E"
+                        },
+                        "DmHY6": {
+                          "enabled": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "vkekt",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "gs6",
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "06"
+                        },
+                        "LsdN4": {
+                          "content": "玩家 F"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xf3Lx",
+          "name": "actionArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZlhEH",
+              "name": "vBtn",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Xqngj",
+                  "fill": "#FFFFFF",
+                  "content": "確認投票",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Yh0bF",
+      "x": -1340,
+      "y": -529,
+      "name": "Main",
+      "clip": true,
+      "width": 465,
+      "height": 714,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "ocLKp",
+      "x": 1850,
+      "y": -1071,
+      "name": "手機首頁 - 檔案櫃風格",
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "T6W2S",
+          "name": "Status Bar",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "5bxSm",
+              "name": "time",
+              "fill": "#0A0A0A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "2HW0A",
+              "name": "status_icons",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "FNf5o",
+                  "name": "icon_sig",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal",
+                  "iconFontFamily": "lucide",
+                  "fill": "#0A0A0A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "3KgE5",
+                  "name": "icon_wifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "lucide",
+                  "fill": "#0A0A0A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "9h8TH",
+                  "name": "icon_bat",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery",
+                  "iconFontFamily": "lucide",
+                  "fill": "#0A0A0A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nF6pM",
+          "name": "Header",
+          "width": "fill_container",
+          "gap": 8,
+          "padding": [
+            20,
+            20,
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "QwCjp",
+              "name": "logo_txt",
+              "fill": "#000000ff",
+              "content": "Cluiche",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": "800",
+              "letterSpacing": 2
+            },
+            {
+              "type": "frame",
+              "id": "8AiQC",
+              "name": "Top Actions",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Ht2wV",
+                  "name": "Create Small",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "#FF3B30",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "VsNNa",
+                      "name": "create_small_icon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "circle-plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lonxv",
+                  "name": "Join Small",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#0A0A0A"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "dsXKZ",
+                      "name": "join_small_icon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "log-in",
+                      "iconFontFamily": "lucide",
+                      "fill": "#0A0A0A"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bXDqP",
+          "name": "Tab System",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "text",
+              "id": "7XT3k",
+              "name": "title",
+              "fill": "#0A0A0A",
+              "content": "檔案櫃",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 42,
+              "fontWeight": "700",
+              "letterSpacing": -1.5
+            },
+            {
+              "type": "frame",
+              "id": "mrhiR",
+              "name": "Tabs",
+              "width": "fill_container",
+              "gap": 4,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eZJ9m",
+                  "name": "Active Tab",
+                  "height": 40,
+                  "fill": "#0A0A0A",
+                  "cornerRadius": [
+                    12,
+                    12,
+                    0,
+                    0
+                  ],
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0mmV5",
+                      "name": "active_txt",
+                      "fill": "#FFFFFF",
+                      "content": "主要",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cVHzb",
+                  "name": "Inactive Tab 1",
+                  "height": 36,
+                  "fill": "#F5F5F5",
+                  "stroke": {
+                    "thickness": {
+                      "top": 1,
+                      "right": 1,
+                      "left": 1
+                    },
+                    "fill": "#E0E0E0"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Mjz1e",
+                      "name": "inactive_txt1",
+                      "fill": "#777777",
+                      "content": "歷史",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Axda0",
+                  "name": "Inactive Tab 2",
+                  "height": 36,
+                  "fill": "#F5F5F5",
+                  "stroke": {
+                    "thickness": {
+                      "top": 1,
+                      "right": 1,
+                      "left": 1
+                    },
+                    "fill": "#E0E0E0"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "75t8S",
+                      "name": "inactive_txt2",
+                      "fill": "#777777",
+                      "content": "素材",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qLHdE",
+              "name": "Content Area",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#FFFFFF",
+              "stroke": {
+                "thickness": {
+                  "top": 2
+                }
+              },
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fKrZ3",
+                  "name": "Ticket Record 1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "thickness": 1
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SYXNf",
+                      "name": "Stub",
+                      "width": 80,
+                      "height": "fill_container",
+                      "fill": "#0A0A0A",
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yANTn",
+                          "name": "t1_stub_txt",
+                          "rotation": 90,
+                          "fill": "#FFFFFF",
+                          "content": "WIN",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q8HlI",
+                      "name": "Main",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WdCmP",
+                          "name": "t1_header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ofxyw",
+                              "name": "t1_title",
+                              "fill": "#0A0A0A",
+                              "content": "標準 12 人局",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "2vJmy",
+                              "name": "t1_date",
+                              "fill": "#999999",
+                              "content": "02/28",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y7QCq",
+                          "name": "t1_info",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nyghJ",
+                              "name": "t1_role",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IjfTn",
+                                  "name": "t1_role_label",
+                                  "fill": "#999999",
+                                  "content": "ROLE",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gdOaK",
+                                  "name": "t1_role_val",
+                                  "fill": "#0A0A0A",
+                                  "content": "預言家",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dkUj4",
+                              "name": "t1_time",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GKTo3",
+                                  "name": "t1_time_label",
+                                  "fill": "#999999",
+                                  "content": "TIME",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "8uiZJ",
+                                  "name": "t1_time_val",
+                                  "fill": "#0A0A0A",
+                                  "content": "45 MIN",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TDOfN",
+                  "name": "Ticket Record 2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "thickness": 1
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3FIDf",
+                      "name": "Stub",
+                      "width": 80,
+                      "height": "fill_container",
+                      "fill": "#F5F5F5",
+                      "stroke": {
+                        "thickness": {
+                          "right": 1
+                        },
+                        "fill": "#0A0A0A"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v4np0",
+                          "name": "t2_stub_txt",
+                          "rotation": 90,
+                          "fill": "#FF3B30",
+                          "content": "LOST",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t1Lzd",
+                      "name": "Main",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mpHSR",
+                          "name": "t2_header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OXixp",
+                              "name": "t2_title",
+                              "fill": "#0A0A0A",
+                              "content": "進階 9 人局",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "fkkfR",
+                              "name": "t2_date",
+                              "fill": "#999999",
+                              "content": "02/27",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MKFGR",
+                          "name": "t2_info",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "R9i6x",
+                              "name": "t2_role",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YmkgI",
+                                  "name": "t2_role_label",
+                                  "fill": "#999999",
+                                  "content": "ROLE",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MCxf4",
+                                  "name": "t2_role_val",
+                                  "fill": "#0A0A0A",
+                                  "content": "狼人",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pzYCv",
+                              "name": "t2_time",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "9rH6c",
+                                  "name": "t2_time_label",
+                                  "fill": "#999999",
+                                  "content": "TIME",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wWY3Z",
+                                  "name": "t2_time_val",
+                                  "fill": "#0A0A0A",
+                                  "content": "30 MIN",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "4rOep",
+      "x": 0,
+      "y": 0,
+      "name": "Component/Avatar",
+      "reusable": true,
+      "width": 80,
+      "height": 100,
+      "layout": "vertical",
+      "gap": 4,
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "VuVG9",
+          "name": "avatarBox",
+          "width": 64,
+          "height": 64,
+          "fill": "#FFFFFF",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "7hmnm",
+              "width": 32,
+              "height": 32,
+              "iconFontName": "user",
+              "iconFontFamily": "lucide",
+              "fill": "#000000"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "pZ3oK",
+          "name": "orderText",
+          "fill": "#737373",
+          "content": "01",
+          "fontFamily": "Inter",
+          "fontSize": 10,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "LsdN4",
+          "name": "nameText",
+          "fill": "#0A0A0A",
+          "content": "Player",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "N9PDJ",
+          "name": "voteInfo",
+          "enabled": false,
+          "gap": 2,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "iI5Rg",
+              "name": "voteDot",
+              "fill": "#EF4444",
+              "width": 6,
+              "height": 6
+            },
+            {
+              "type": "text",
+              "id": "WDMPe",
+              "name": "voteCount",
+              "fill": "#EF4444",
+              "content": "x3",
+              "fontFamily": "Inter",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5f7Bt",
+          "name": "transferAction",
+          "enabled": false,
+          "width": "fill_container",
+          "height": 24,
+          "fill": "#F3F4F6",
+          "cornerRadius": 4,
+          "gap": 2,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "D1MQd",
+              "name": "icon",
+              "width": 10,
+              "height": 10,
+              "iconFontName": "arrow-right-left",
+              "iconFontFamily": "lucide",
+              "fill": "#4B5563"
+            },
+            {
+              "type": "text",
+              "id": "m1KdM",
+              "name": "text",
+              "fill": "#4B5563",
+              "content": "移轉",
+              "fontFamily": "Inter",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "kk543",
+          "name": "deadOverlay",
+          "enabled": false,
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#00000080",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "63xyS",
+              "name": "deadIcon",
+              "width": 32,
+              "height": 32,
+              "iconFontName": "skull",
+              "iconFontFamily": "lucide",
+              "fill": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yuruT",
+          "name": "roleBadge",
+          "enabled": false,
+          "width": 24,
+          "height": 24,
+          "fill": "#3B82F6",
+          "cornerRadius": 12,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "frame",
+          "id": "DmHY6",
+          "name": "deadOverlay",
+          "enabled": false,
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#00000080",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "xpCHK",
+              "name": "deadIcon",
+              "width": 32,
+              "height": 32,
+              "iconFontName": "skull",
+              "iconFontFamily": "lucide",
+              "fill": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BD5av",
+          "name": "roleBadge",
+          "enabled": false,
+          "width": 24,
+          "height": 24,
+          "fill": "#3B82F6",
+          "cornerRadius": 12,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "3yG14",
+              "name": "roleIcon",
+              "width": 14,
+              "height": 14,
+              "iconFontName": "shield",
+              "iconFontFamily": "lucide",
+              "fill": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "fmEuN",
+      "x": -1318,
+      "y": 551,
+      "name": "房間等候頁-房主",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "152SG",
+          "name": "roomHeader",
+          "width": "fill_container",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            }
+          },
+          "gap": 16,
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "zdu8E",
+              "name": "roomNoSection",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "36uiY",
+                  "name": "roomNoLabel",
+                  "fill": "#737373",
+                  "content": "ROOM NAME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "oa39d",
+                  "name": "roomNoValue",
+                  "fill": "#0A0A0A",
+                  "content": "快樂玩吧！",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 32,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HwWAy",
+              "name": "actionButtons",
+              "height": 32,
+              "fill": "#bdff00ff",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HVvCH",
+                  "name": "shareBtn",
+                  "width": 73,
+                  "height": 32,
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#000000"
+                  },
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Xt4fF",
+                      "name": "shareBtnText",
+                      "fill": "#0A0A0A",
+                      "content": "分享房間",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RIrwb",
+              "name": "actionButtons",
+              "height": 32,
+              "fill": "#000000ff",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7Ezoh",
+                  "name": "shareBtn",
+                  "width": 73,
+                  "height": 32,
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#000000"
+                  },
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hHsK2",
+                      "name": "shareBtnText",
+                      "fill": "#ffffffff",
+                      "content": "移轉房主",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "R2VfZ",
+          "name": "statusCard",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "f0E47",
+              "name": "statusLine1",
+              "width": "fill_container",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QxBq4",
+                  "name": "ruleName",
+                  "rotation": 0.08926407020637502,
+                  "fill": "#0A0A0A",
+                  "content": "等待其他玩家加入...",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UyuJF",
+          "name": "seatsContainer",
+          "width": "fill_container",
+          "height": 519,
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1,
+              "bottom": 1
+            }
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            16,
+            0
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "PWEik",
+              "name": "seatsGrid",
+              "width": "fill_container",
+              "height": 503,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "PnElU",
+                  "x": 59,
+                  "y": 165.84239324340712,
+                  "rotation": 0.09231985784489993,
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "crown",
+                  "iconFontFamily": "lucide",
+                  "fill": "#000000"
+                },
+                {
+                  "type": "frame",
+                  "id": "YgdfD",
+                  "x": 0,
+                  "y": 20,
+                  "name": "row4",
+                  "width": "fill_container(432)",
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "id": "tQyE4",
+                      "type": "ref",
+                      "ref": "4rOep",
+                      "name": "s10",
+                      "descendants": {
+                        "pZ3oK": {
+                          "content": "10",
+                          "flipX": false,
+                          "flipY": false,
+                          "width": 11,
+                          "height": 12,
+                          "x": 34.5,
+                          "y": 68
+                        },
+                        "LsdN4": {
+                          "content": "本人",
+                          "fill": "#000000ff"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y8H5l",
+                  "x": 0,
+                  "y": 141,
+                  "name": "voterGrid",
+                  "width": "fill_container(432)",
+                  "height": 346,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yyR7P",
+                      "x": 0,
+                      "y": 0,
+                      "name": "gameGrid",
+                      "width": "fill_container(432)",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "7zlOE",
+                          "name": "grow1",
+                          "width": "fill_container",
+                          "justifyContent": "space_around",
+                          "children": [
+                            {
+                              "id": "efj77",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs1",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "02"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 A"
+                                },
+                                "N9PDJ": {
+                                  "enabled": false
+                                },
+                                "WDMPe": {
+                                  "content": "3 票"
+                                }
+                              }
+                            },
+                            {
+                              "id": "X18sQ",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs2",
+                              "opacity": 0.6,
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "03"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家Ｂ"
+                                },
+                                "DmHY6": {
+                                  "enabled": false
+                                },
+                                "xpCHK": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "nAJs7",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs3",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "04"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 C"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vSWgB",
+                          "name": "grow2",
+                          "width": "fill_container",
+                          "justifyContent": "space_around",
+                          "children": [
+                            {
+                              "id": "cjClK",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs4",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "05"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 D"
+                                },
+                                "BD5av": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "MhIye",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs5",
+                              "opacity": 0.6,
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "06"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 E"
+                                },
+                                "DmHY6": {
+                                  "enabled": false
+                                },
+                                "xpCHK": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "gwXn8",
+                              "type": "ref",
+                              "ref": "4rOep",
+                              "name": "gs6",
+                              "descendants": {
+                                "pZ3oK": {
+                                  "content": "07"
+                                },
+                                "LsdN4": {
+                                  "content": "玩家 F"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Jr50F",
+                      "x": 0,
+                      "y": 239.80372240851545,
+                      "name": "grow2",
+                      "width": "fill_container(432)",
+                      "justifyContent": "space_around",
+                      "children": [
+                        {
+                          "id": "4sI7s",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs4",
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "08",
+                              "enabled": true
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            },
+                            "BD5av": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "wcvyO",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs5",
+                          "opacity": 0.6,
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "09"
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            },
+                            "DmHY6": {
+                              "enabled": false
+                            },
+                            "xpCHK": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "x59gI",
+                          "type": "ref",
+                          "ref": "4rOep",
+                          "name": "gs6",
+                          "descendants": {
+                            "pZ3oK": {
+                              "content": "10"
+                            },
+                            "LsdN4": {
+                              "content": "等待中..."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LD2Og",
+                      "x": 49,
+                      "y": 219.80372240851545,
+                      "name": "voteInfo",
+                      "fill": "#d9d9d9ff",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1
+                      },
+                      "gap": 2,
+                      "padding": 2,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wJpDb",
+                          "name": "voteCount",
+                          "fill": "#000000ff",
+                          "content": "移轉房主",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "28epL",
+                  "x": 204,
+                  "y": 7.803722408515455,
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "crown",
+                  "iconFontFamily": "lucide",
+                  "fill": [
+                    "#fffd00ff",
+                    "#00000033"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e8oBp",
+          "name": "actionArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "69Nla",
+              "name": "startBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#e5e5e5",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Oy7ij",
+                  "name": "startBtnText",
+                  "fill": "#000000ff",
+                  "content": "取消準備",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kHV6H",
+              "name": "leaveBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "transparent",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "layout": "vertical",
+              "padding": [
+                12,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mwP1p",
+                  "name": "leaveBtnText",
+                  "fill": "#DC2626",
+                  "content": "離開房間",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "yjdVP",
+      "x": 850,
+      "y": 1500,
+      "name": "遊戲階段 - 女巫行動",
+      "width": 400,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "1dd5G",
+          "name": "wHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "EZydH",
+              "fill": "#0A0A0A",
+              "content": "NIGHT PHASE",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "fCUvL",
+              "fill": "#737373",
+              "content": "女巫行動 - 今晚死亡玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FQU1F",
+          "name": "deadInfo",
+          "width": "fill_container",
+          "fill": "#FEF2F2",
+          "stroke": {
+            "thickness": {
+              "left": 4
+            },
+            "fill": "#DC2626"
+          },
+          "padding": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "r5C56",
+              "fill": "#DC2626",
+              "content": "05 號玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "bold"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "S1n3l",
+          "name": "actionArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "8rMUF",
+              "name": "antidoteBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#059669",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NdLJc",
+                  "fill": "#FFFFFF",
+                  "content": "使用解藥救人",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nW3Ad",
+              "name": "poisonBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#DC2626",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HF6dx",
+                  "fill": "#FFFFFF",
+                  "content": "使用毒藥殺人",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3NZan",
+              "name": "passBtn",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "#00000000",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ElCFp",
+                  "fill": "#0A0A0A",
+                  "content": "不使用技能",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "gtFCv",
+      "x": 1300,
+      "y": 1500,
+      "name": "遊戲階段 - 獵人開槍",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "sjqhe",
+          "name": "hHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kWnBN",
+              "fill": "#0A0A0A",
+              "content": "GAME EVENT",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "fr2Da",
+              "fill": "#737373",
+              "content": "獵人發動技能 - 請選擇一名玩家",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "x455p",
+          "name": "hGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "YTejC",
+              "name": "row1",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "WmWT7",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "01"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 A"
+                    }
+                  }
+                },
+                {
+                  "id": "Gcd5U",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "02"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 B"
+                    }
+                  }
+                },
+                {
+                  "id": "mHXED",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "03"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 C"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nHTi2",
+              "name": "row2",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "xID9s",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "04"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 D"
+                    }
+                  }
+                },
+                {
+                  "id": "cbjC2",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "05"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 E"
+                    }
+                  }
+                },
+                {
+                  "id": "7kCxU",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "06"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 F"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MKXwI",
+              "name": "row3",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "3j0nS",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "07"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 G"
+                    }
+                  }
+                },
+                {
+                  "id": "U9qb2",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "08"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 H"
+                    }
+                  }
+                },
+                {
+                  "id": "vqno4",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "09"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 I"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BCBQg",
+              "name": "row4",
+              "width": "fill_container",
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "YyGiC",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "10"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 J"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "J4Z2N",
+          "name": "hAction",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#0A0A0A",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "MKJef",
+              "fill": "#FFFFFF",
+              "content": "確認開槍",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": "800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "TKjyr",
+      "x": 1850,
+      "y": 1500,
+      "name": "遊戲階段 - 警徽流",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "3DHPt",
+          "name": "hoHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "DyKgs",
+              "fill": "#0A0A0A",
+              "content": "ELECTION",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "drMTx",
+              "fill": "#737373",
+              "content": "移交警徽 - 請選擇繼承人",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tGjOt",
+          "name": "hoGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "r6D6G",
+              "name": "hoRow1",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "pjkbJ",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "01"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 A"
+                    }
+                  }
+                },
+                {
+                  "id": "JU6Qt",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "02"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 B"
+                    }
+                  }
+                },
+                {
+                  "id": "hqGDh",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "03"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 C"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4pEsI",
+              "name": "hoRow2",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "Rss5H",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "04"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 D"
+                    }
+                  }
+                },
+                {
+                  "id": "Mvt9n",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "05"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 E"
+                    }
+                  }
+                },
+                {
+                  "id": "7ht5j",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "06"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 F"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nloFC",
+              "name": "hoRow3",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "l8n5u",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "07"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 G"
+                    }
+                  }
+                },
+                {
+                  "id": "QHikZ",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "08"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 H"
+                    }
+                  }
+                },
+                {
+                  "id": "QEE7Z",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "09"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 I"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4hX6u",
+              "name": "hoRow4",
+              "width": "fill_container",
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "aWeMN",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "10"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 J"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HgRb5",
+          "name": "hoActionArea",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "R2YIP",
+              "name": "hoBtn1",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#0A0A0A",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5JLDD",
+                  "fill": "#FFFFFF",
+                  "content": "移交警徽",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ztxNG",
+              "name": "hoBtn2",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#00000000",
+              "cornerRadius": 4,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#000000"
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Eq3m9",
+                  "fill": "#DC2626",
+                  "content": "撕掉警徽",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "5BvRQ",
+      "x": 1300,
+      "y": 1000,
+      "name": "遊戲階段 - 警長投票",
+      "width": 480,
+      "fill": "#FAFAF9",
+      "cornerRadius": 4,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ZGfsq",
+          "name": "svHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "LJHdD",
+              "fill": "#0A0A0A",
+              "content": "SHERIFF ELECTION",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "AfvwH",
+              "fill": "#737373",
+              "content": "請投票給警長候選人",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6K3yb",
+          "name": "svGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "CuBmx",
+              "name": "svRow1",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "wCn6y",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "01"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 A"
+                    }
+                  }
+                },
+                {
+                  "id": "KROW6",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "02"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 B"
+                    }
+                  }
+                },
+                {
+                  "id": "WR0nb",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "03"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 C"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "khd3V",
+              "name": "svRow2",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "JhMmu",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "04"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 D"
+                    }
+                  }
+                },
+                {
+                  "id": "eCC6y",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "05"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 E"
+                    }
+                  }
+                },
+                {
+                  "id": "BuPxD",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "06"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 F"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5lzxO",
+              "name": "svRow3",
+              "width": "fill_container",
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "id": "sRT1y",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "07"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 G"
+                    }
+                  }
+                },
+                {
+                  "id": "bb7TT",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "08"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 H"
+                    }
+                  }
+                },
+                {
+                  "id": "4Gqnr",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "09"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 I"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Zlc0Y",
+              "name": "svRow4",
+              "width": "fill_container",
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "OF9J9",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "10"
+                    },
+                    "LsdN4": {
+                      "content": "玩家 J"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "x9bNy",
+          "name": "svAction",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#0A0A0A",
+          "cornerRadius": 4,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "gXwZL",
+              "fill": "#FFFFFF",
+              "content": "確認投票",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": "800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "7YUym",
+      "x": 2400,
+      "y": 1000,
+      "name": "Gemini Design - Morning Vote",
+      "width": 390,
+      "height": 844,
+      "fill": "#333333",
+      "cornerRadius": 32,
+      "stroke": {
+        "thickness": 2,
+        "fill": "#000000"
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "PS1pJ",
+          "name": "gHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "DdwAP",
+              "fill": "#4ADE80",
+              "content": "Morning Phase Day 1",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "W2Fo2",
+              "fill": "#E5E5E5",
+              "content": "Select a player to vote",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "DCA5V",
+          "name": "gGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "POAGM",
+              "name": "gRow1",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "id": "RGNV5",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "01",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 1",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "jpZFK",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "02",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 2",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "rTYVg",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "03",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 3",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "grXU7",
+              "name": "gRow2",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "id": "vcp3G",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "04",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 4",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "pU83G",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "name": "selPlayer",
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#00F2FE"
+                  },
+                  "cornerRadius": 8,
+                  "padding": 4,
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "05",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 5",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "bbv1F",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "06",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 6",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2rctm",
+              "name": "gRow3",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "id": "0fcN0",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "07",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 7",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "wmSuj",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "08",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 8",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                },
+                {
+                  "id": "BCn7z",
+                  "type": "ref",
+                  "ref": "4rOep",
+                  "descendants": {
+                    "pZ3oK": {
+                      "content": "09",
+                      "fill": "#E5E5E5"
+                    },
+                    "LsdN4": {
+                      "content": "Player 9",
+                      "fill": "#FFFFFF"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gSAFf",
+          "name": "bottomSheet",
+          "width": "fill_container",
+          "fill": "#1F1F1F",
+          "cornerRadius": [
+            24,
+            24,
+            0,
+            0
+          ],
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          },
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "6cbFt",
+              "name": "voteBtn",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FF8C00",
+              "cornerRadius": 28,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UgegS",
+                  "fill": "#FFFFFF",
+                  "content": "VOTE",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 18,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
